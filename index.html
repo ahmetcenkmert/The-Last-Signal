@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <title>The Last Signal - Prototype</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-shell">
+    <canvas id="gameCanvas" aria-label="The Last Signal game canvas"></canvas>
+    <div id="hud" class="hud hidden">
+      <div class="score-wrap">
+        <span class="label">SKOR</span>
+        <span id="scoreValue" class="value">0</span>
+      </div>
+    </div>
+    <div id="overlay" class="overlay hidden">
+      <img id="overlayIcon" class="overlay-icon hidden" alt="The Last Signal icon">
+      <h1 id="overlayTitle">The Last Signal</h1>
+      <p id="overlayText">Yukleniyor...</p>
+      <div id="overlayProgress" class="overlay-progress hidden" aria-hidden="true">
+        <div id="overlayProgressFill" class="overlay-progress-fill"></div>
+      </div>
+      <div id="overlayActions" class="overlay-actions hidden">
+        <button id="reviveBtn" class="overlay-action-btn reward-btn revive-btn hidden" type="button" aria-label="Devam Et"></button>
+        <button id="tripleBtn" class="overlay-action-btn reward-btn triple-btn hidden" type="button" aria-label="Altin x3"></button>
+        <button id="restartBtn" class="overlay-action-btn restart-btn hidden" type="button" aria-label="Tekrar Baslat"></button>
+        <button id="homeBtn" class="overlay-action-btn home-btn hidden" type="button" aria-label="Ana Menu"></button>
+      </div>
+    </div>
+    <div id="storyLogLayer" class="story-log-layer hidden" aria-hidden="true">
+      <video id="storyLogVideo" class="story-log-video" preload="auto" playsinline webkit-playsinline></video>
+      <div id="storyLogCaption" class="story-log-caption">LOG</div>
+    </div>
+  </main>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
+
